@@ -1,0 +1,52 @@
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Hardware Store Cashiering & Inventory System.exe.config
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Hardware Store Cashiering & Inventory System.exe
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Hardware Store Cashiering & Inventory System.pdb
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\BouncyCastle.Cryptography.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Google.Protobuf.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\K4os.Compression.LZ4.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\K4os.Compression.LZ4.Streams.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\K4os.Hash.xxHash.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\MySql.Data.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Buffers.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.IO.Pipelines.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Memory.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Numerics.Vectors.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\ZstdSharp.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\BouncyCastle.Cryptography.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Google.Protobuf.pdb
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Google.Protobuf.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\K4os.Compression.LZ4.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\K4os.Compression.LZ4.Streams.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\K4os.Hash.xxHash.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\MySql.Data.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Buffers.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.IO.Pipelines.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Memory.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Numerics.Vectors.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware Store Cashiering & Inventory System.csproj.AssemblyReference.cache
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Cashier.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Category.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Form1.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Inventory.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Properties.Resources.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Reports.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.User.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware Store Cashiering & Inventory System.csproj.GenerateResource.cache
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware Store Cashiering & Inventory System.csproj.CoreCompileInputs.cache
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware.A2598164.Up2Date
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware Store Cashiering & Inventory System.exe
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware Store Cashiering & Inventory System.pdb
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.ReceiptForm.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware_Store_Cashiering___Inventory_System.Dashboard.resources
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\obj\Debug\Hardware Store Cashiering & Inventory System.exe.config
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Guna.UI2.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Newtonsoft.Json.dll
+E:\HardwareStoreCashieringSystem\Hardware Store Cashiering & Inventory System\Hardware Store Cashiering & Inventory System\bin\Debug\Newtonsoft.Json.xml

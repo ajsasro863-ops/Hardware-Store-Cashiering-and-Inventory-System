@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\inventory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\inventory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\connectdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\connectdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|e:\\hardwarestorecashieringsystem\\hardware store cashiering \u0026 inventory system\\hardware store cashiering \u0026 inventory system\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\categorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\categorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\reports.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\reports.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\inventorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\inventorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\userclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\userclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\salesstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\salesstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\appdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\receiptform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\hardware store cashiering \u0026 inventory system\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{890A57C6-A48C-442B-B749-B3A8D30FE422}|Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System.csproj|solutionrelative:hardware store cashiering \u0026 inventory system\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Form1.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Form1.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Form1.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T05:59:40.453Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Form1.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Form1.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Form1.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:46:22.725Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Dashboard.Designer.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Dashboard.Designer.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Dashboard.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T07:21:35.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Inventory.Designer.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Inventory.Designer.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Inventory.Designer.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Inventory.Designer.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Inventory.Designer.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAYwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:13:24.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Reports.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Reports.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Reports.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Reports.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwOUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:02:08.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\CategoryModel.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\CategoryModel.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\CategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:16:22.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InventoryStore.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\InventoryStore.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\InventoryStore.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\InventoryStore.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\InventoryStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T07:46:10.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryStore.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\CategoryStore.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\CategoryStore.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\CategoryStore.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\CategoryStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T07:33:19.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ReportService.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\ReportService.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ReportService.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T07:04:46.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Reports.Designer.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Reports.Designer.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Reports.Designer.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Reports.Designer.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Reports.Designer.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAjwK4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T06:10:46.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SalesStore.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\SalesStore.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\SalesStore.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\SalesStore.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\SalesStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T05:22:32.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppData.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\AppData.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\AppData.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\AppData.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\AppData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T05:11:11.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Program.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Program.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Program.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T03:49:00.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserClass.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\UserClass.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\UserClass.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\UserClass.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\UserClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T03:39:14.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\UserSession.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\UserSession.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\UserSession.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T06:21:16.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T04:44:25.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T04:38:19.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReceiptForm.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:55:01.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReceiptForm.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\ReceiptForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:49:59.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CashierService.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\CashierService.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\CashierService.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\CashierService.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\CashierService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T04:43:14.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cashier.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:06:48.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAawNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:45:09.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\User.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\User.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\User.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\User.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:36:04.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Inventory.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Inventory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:05:19.357Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Reports.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Reports.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Reports.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:07:14.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs [Design]",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Category.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Category.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Category.cs [Design]",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Category.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:06:04.766Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Category.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Category.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Category.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Category.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAALEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:42:09.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConnectDB.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ConnectDB.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\ConnectDB.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\ConnectDB.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\ConnectDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:13:32.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cashier.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\Cashier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:50:48.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\User.cs",
+              "RelativeDocumentMoniker": "Hardware Store Cashiering \u0026 Inventory System\\User.cs",
+              "ToolTip": "E:\\HardwareStoreCashieringSystem\\Hardware Store Cashiering \u0026 Inventory System\\Hardware Store Cashiering \u0026 Inventory System\\User.cs",
+              "RelativeToolTip": "Hardware Store Cashiering \u0026 Inventory System\\User.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAwwKEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:59:23.63Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
