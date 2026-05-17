@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hardware Store Login</title>
+
+<style>
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= BODY ================= */
+body.login-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+}
+
+/* ================= CONTAINER ================= */
+.login-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ================= LOGIN BOX ================= */
+.login-box {
+    width: 360px;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* TITLE */
+.login-box h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 5px;
+}
+
+/* SUBTITLE */
+.login-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+/* INPUTS */
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background: #0f172a;
+    color: white;
+    outline: none;
+}
+
+/* ================= SHOW PASSWORD FIX ================= */
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.show-password input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+/* ================= BUTTON ================= */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #1d4ed8;
+}
+
+/* FOOTER */
+.login-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+</style>
+</head>
+
+<body class="login-body">
+
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h2>LOGIN</h2>
+        <p class="login-subtitle">Welcome Back</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <!-- SHOW PASSWORD -->
+        <div class="show-password">
+            <input type="checkbox" id="showPass" onclick="togglePass()">
+            <label for="showPass">Show Password</label>
+        </div>
+
+        <button class="login-btn" onclick="login()">LOGIN</button>
+
+        <div class="login-footer">
+            Hardware Store System 2026
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+/* ================= SHOW PASSWORD ================= */
+function togglePass() {
+    let pass = document.getElementById("password");
+
+    if (pass.type === "password") {
+        pass.type = "text";
+    } else {
+        pass.type = "password";
+    }
+}
+
+/* ================= LOGIN FUNCTION ================= */
+function login() {
+
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if (user === "admin" && pass === "admin1234") {
+        localStorage.setItem("role", "admin");
+        window.location.href = "index.html";
+    }
+    else if (user === "cashier" && pass === "cashier1234") {
+        localStorage.setItem("role", "cashier");
+        window.location.href = "index.html";
+    }
+    else {
+        alert("Invalid login!");
+    }
+}
+
+</script>
+
+</body>
+</html>

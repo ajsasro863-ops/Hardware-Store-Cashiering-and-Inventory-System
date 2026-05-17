@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hardware System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkRole(); loadDashboard(); loadCategories(); loadProducts(); loadUsers(); loadReports(); showSection('dashboard')">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <h2>Hardware System</h2>
+
+    <a href="#" onclick="showSection('dashboard')">Dashboard</a>
+    <a href="#" onclick="showSection('category')">Category</a>
+    <a href="#" onclick="showSection('inventory')">Inventory</a>
+
+    <!-- ADMIN ONLY -->
+    <a href="#" id="usersMenu" onclick="showSection('users')">Users</a>
+    <a href="#" id="reportsMenu" onclick="showSection('reports')">Reports</a>
+
+    <!-- CASHIER ONLY -->
+    <a href="#" id="cashierMenu" onclick="showSection('cashier')">Cashier</a>
+
+    <a href="#" onclick="logout()" class="logout">Logout</a>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+    <h2>Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Products</h3>
+            <p id="totalProducts">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Sales</h3>
+            <p id="totalSales">₱0</p>
+        </div>
+
+        <div class="card">
+            <h3>Stock</h3>
+            <p id="totalStock">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Users</h3>
+            <p id="totalUsers">0</p>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORY -->
+<section id="category">
+
+    <h2>Category</h2>
+
+    <div class="form-box">
+
+        <input type="hidden" id="categoryId">
+
+        <input type="text" id="categoryName" placeholder="Category Name">
+
+        <textarea id="categoryDesc" placeholder="Description"></textarea>
+
+        <button class="btn add" onclick="addCategory()">Add Category</button>
+        <button class="btn update" onclick="updateCategory()">Update Category</button>
+        <button class="btn delete" onclick="deleteCategory()">Delete Category</button>
+        <button class="btn clear" onclick="clearCategory()">Clear Fields</button>
+
+        <input type="text" id="searchCategory" placeholder="Search Category" onkeyup="loadCategories()">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Category Name</th>
+                    <th>Description</th>
+                    <th>Created Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="categoryTable"></tbody>
+        </table>
+
+    </div>
+</section>
+
+<!-- INVENTORY -->
+<section id="inventory">
+
+    <h2>Inventory</h2>
+
+    <div class="form-box">
+
+        <input type="hidden" id="productId">
+
+        <input type="text" id="productName" placeholder="Product Name">
+
+        <select id="productCategory"></select>
+
+        <input type="number" id="productPrice" placeholder="Price">
+
+        <input type="number" id="productStock" placeholder="Stock">
+
+        <button class="btn add" onclick="addProduct()">Add Product</button>
+        <button class="btn update" onclick="updateProduct()">Update Product</button>
+        <button class="btn delete" onclick="deleteProduct()">Delete Product</button>
+        <button class="btn clear" onclick="clearProduct()">Clear Fields</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Product Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Date Added</th>
+                </tr>
+            </thead>
+
+            <tbody id="inventoryTable"></tbody>
+        </table>
+
+    </div>
+</section>
+
+<!-- CASHIER -->
+<section id="cashier">
+
+    <h2>Cashier Module</h2>
+
+    <div class="form-box">
+
+        <h3>Product List</h3>
+
+        <input type="text" id="searchProduct" placeholder="Search Product" onkeyup="loadProducts()">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="cashierProducts"></tbody>
+        </table>
+
+        <h3>Cart</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="cartTableBody"></tbody>
+        </table>
+
+       <div class="cashier-footer">
+
+    <!-- LEFT SIDE -->
+    <div class="cart-actions">
+
+        <button class="btn delete" onclick="clearCart()">Clear Cart</button>
+
+        <table id="cartTable">
+            <tbody id="cartTableBody"></tbody>
+        </table>
+
+    </div>
+
+    <!-- RIGHT SIDE TOTALS -->
+    <div class="totals-panel">
+
+        <div class="row">
+            <span>Subtotal</span>
+            <span>₱<span id="subtotal">0</span></span>
+        </div>
+
+        <div class="row">
+            <span>Discount</span>
+            <input type="number" id="discount" onkeyup="computeTotal()">
+        </div>
+
+        <div class="row">
+            <span>Total Discount</span>
+            <span>₱<span id="discountResult">0</span></span>
+        </div>
+
+        <div class="row">
+            <span>VAT (12%)</span>
+            <span>₱<span id="vat">0</span></span>
+        </div>
+
+        <div class="row grand">
+            <span>Grand Total</span>
+            <span>₱<span id="grandTotal">0</span></span>
+        </div>
+
+        <div class="row">
+            <span>Cash</span>
+            <input type="number" id="amountTendered" onkeyup="computeChange()">
+        </div>
+
+        <div class="row">
+            <span>Change</span>
+            <span>₱<span id="change">0</span></span>
+        </div>
+
+        <div class="row">
+            <select id="paymentMethod">
+                <option>Cash</option>
+                <option>GCash</option>
+                <option>PayMaya</option>
+                <option>Card</option>
+            </select>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- BUTTON BAR -->
+<div class="action-bar">
+    <button class="btn add" onclick="checkout()">Checkout</button>
+    <button class="btn update" onclick="printReceipt()">Print Receipt</button>
+    <button class="btn delete" onclick="holdSale()">Hold Sale</button>
+    <button class="btn clear" onclick="resumeSale()">Resume Sale</button>
+</div>
+            <option>Cash</option>
+            <option>GCash</option>
+            <option>PayMaya</option>
+            <option>Card</option>
+        </select>
+
+        <button class="btn add" onclick="checkout()">Checkout</button>
+        <button class="btn update" onclick="printReceipt()">Print Receipt</button>
+        <button class="btn delete" onclick="holdSale()">Hold Sale</button>
+        <button class="btn clear" onclick="resumeSale()">Resume Sale</button>
+
+    </div>
+</section>
+
+<!-- USERS -->
+<section id="users">
+
+    <h2>User Management</h2>
+
+    <div class="form-box">
+
+        <input type="text" id="newUsername" placeholder="Username">
+        <input type="password" id="newPassword" placeholder="Password">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+        <select id="userRole">
+            <option>admin</option>
+            <option>cashier</option>
+        </select>
+
+        <select id="userStatus">
+            <option>Active</option>
+            <option>Inactive</option>
+        </select>
+
+        <button class="btn add" onclick="addUser()">Add User</button>
+        <button class="btn delete" onclick="deleteUser()">Delete User</button>
+        <button class="btn clear" onclick="clearUser()">Clear</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="usersTable"></tbody>
+        </table>
+
+    </div>
+</section>
+
+<!-- REPORTS -->
+<section id="reports">
+
+    <h2>Reports</h2>
+
+    <div class="form-box">
+
+        <select id="reportType">
+            <option>Category Report</option>
+            <option>Inventory Report</option>
+            <option>Cashier Report</option>
+        </select>
+
+        <button class="btn add" onclick="generateReport()">Generate Report</button>
+
+        <h3>Total Sales: ₱<span id="reportSales">0</span></h3>
+        <h3>Total Transaction: <span id="reportTransactions">0</span></h3>
+        <h3>Total Profit: ₱<span id="reportProfit">0</span></h3>
+        <h2>Grand Total: ₱<span id="reportGrand">0</span></h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Date</th>
+                    <th>Invoice</th>
+                    <th>Customer</th>
+                    <th>Total</th>
+                    <th>Payment</th>
+                    <th>Cashier</th>
+                </tr>
+            </thead>
+
+            <tbody id="reportTable"></tbody>
+        </table>
+
+    </div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
